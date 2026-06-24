@@ -1,0 +1,37 @@
+Item ID,Name,Category,Image,Mon,Tue,Wed,Thu,Fri,Sat,Sun
+item-1,Chocolate Cookies,Bakery,Items_Images/item-1.Image.162812.jpg,8,7,8,8,9,9,7
+item-2,Banana Loaf,Bakery,Items_Images/item-2.Image.162819.jpg,7,8,7,7,7,7,8
+item-3,Ice lemon loaf,Bakery,Items_Images/item-3.Image.162826.jpg,7,7,8,7,8,8,7
+item-4,Butter croissant,Bakery,Items_Images/item-4.Image.162832.jpg,7,9,7,7,8,8,7
+item-5,Chocolate croissant,Bakery,Items_Images/item-5.Image.162839.jpg,7,7,7,6,7,7,6
+item-6,Chesse Danish,Bakery,Items_Images/item-6.Image.162846.jpg,7,6,7,7,6,7,7
+item-7,Coffee cake,Bakery,Items_Images/item-7.Image.162855.jpg,8,7,7,7,8,8,8
+item-8,Waffle,Bakery,Items_Images/item-8.Image.162902.jpg,5,5,5,4,5,4,5
+item-9,Birthday cakepop,Bakery,Items_Images/item-9.Image.162909.jpg,4,3,3,3,3,4,3
+item-10,Chocolate cakepop,Bakery,Items_Images/item-10.Image.162916.jpg,3,3,2,2,3,3,3
+item-11,Lemon cakepop,Bakery,Items_Images/item-11.Image.162923.jpg,3,3,3,2,3,3,3
+item-12,Frog cakepop,Bakery,Items_Images/item-12.Image.162929.jpg,3,3,3,3,3,3,3
+item-36,Cookies and Cream Pop,Bakery,,4,4,4,4,4,4,4
+item-35,Unicorn Cake Pop,Bakery,,4,4,4,4,4,4,4
+item-13,Pancakes,Bakery,Items_Images/item-13.Image.162937.jpg,5,4,4,5,4,5,5
+item-14,Mini everything bagels,Bakery,Items_Images/item-14.Image.162945.jpg,5,5,5,5,4,5,5
+item-15,Dill & Rye bagels,Bakery,Items_Images/item-15.Image.162952.jpg,5,5,5,5,5,5,5
+item-16,Marshmello Bar,Bakery,Items_Images/item-16.Image.162959.jpg,9,9,9,9,9,9,9
+item-17,Mandellins,Bakery,Items_Images/item-17.Image.163006.jpg,9,9,9,9,8,8,9
+item-18,Pepper Egg bites,Breakfast,Items_Images/item-18.Image.163014.jpg,10,9,9,9,10,10,10
+item-19,Bacon Egg bites,Breakfast,Items_Images/item-19.Image.163022.jpg,10,10,9,10,10,9,10
+item-20,Potato bites,Breakfast,,5,5,5,5,5,4,5
+item-21,Double smoke bacon,Breakfast,Items_Images/item-21.Image.163028.jpg,8,9,8,7,8,9,9
+item-22,Everything Ham S/W,Breakfast,Items_Images/item-22.Image.163036.jpg,7,9,8,9,8,8,9
+item-23,Ham & Swiss croissant,Breakfast,Items_Images/item-23.Image.163044.jpg,8,8,9,10,8,9,10
+item-24,Sausage & Cheddar,Breakfast,Items_Images/item-24.Image.163050.jpg,8,9,9,8,9,9,9
+item-25,Turkey bacon,Breakfast,Items_Images/item-25.Image.163056.jpg,8,7,7,7,8,8,7
+item-26,Egg Pesto,Breakfast,Items_Images/item-26.Image.163102.jpg,7,8,7,8,7,7,8
+item-27,Spinach Feta,Breakfast,Items_Images/item-27.Image.163108.jpg,12,11,11,12,11,11,12
+item-28,Bacon Gouda,Breakfast,Items_Images/item-28.Image.163115.jpg,8,8,7,8,9,9,8
+item-29,Grilled Chesse,Breakfast,Items_Images/item-29.Image.163122.jpg,8,7,8,8,8,8,8
+item-30,Milk 2%,Milk,,6,6,6,6,6,6,6
+item-31,Skim Milk,Milk,,3,3,3,3,3,3,3
+item-32,Whole Milk,Milk,,3,3,3,3,3,3,3
+item-33,Cream,Milk,,6,6,6,6,6,6,6
+item-34,Heavy Cream ,Milk,,6,6,6,6,6,6,6

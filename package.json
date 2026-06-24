@@ -6,12 +6,20 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "import": "tsx scripts/importInventory.ts",
+    "import-items": "tsx scripts/importItems.ts",
+    "clear-inventory": "tsx scripts/clearInventory.ts"
   },
   "dependencies": {
+    "@prisma/client": "^6.19.3",
+    "csv-parser": "^3.2.1",
     "next": "16.2.9",
+    "prisma": "^6.19.3",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "recharts": "^3.9.0",
+    "tsx": "^4.22.4"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
